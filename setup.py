@@ -5,6 +5,6 @@ setup(
     version="0.0.0.1",
     author="sayanth",
     author_email="sayanth@369gmail.com",
-    install_packages=["openai", "langchain", "stearmlit", "python-dotenv", "PyPDF2"],
+    install_requires=["openai", "langchain", "streamlit", "python-dotenv", "PyPDF2"],
     packages=find_packages()
 )
